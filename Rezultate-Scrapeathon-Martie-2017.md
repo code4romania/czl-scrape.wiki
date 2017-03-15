@@ -11,6 +11,8 @@ Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/a
 Comunicatii|[Ministerul Comunicaţiilor şi pentru Societatea Informaţională](https://www.comunicatii.gov.ro/?page_id=3517)|Complet|Java 8 & Jsoup
 Cultura|[Ministerul Culturii](http://www.cultura.ro/proiecte-acte-normative)|Complet|Java 8 & Webmagic
 Dezvoltare|[Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene](http://www.mdrap.gov.ro/transparenta/consultari-publice)|Complet|Python 2.7 & Scrapy
+Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|In lucru|C#
+Economie|[Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri](http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica)|Complet|NodeJS & Nightmare
 
 # De verificat
 
@@ -18,7 +20,6 @@ Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-d
 Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
 Ministerul Afacerilor Externe|http://www.mae.ro/node/2011
 Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
-Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri|http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica
 Ministerul Energiei|http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/
 Ministerul Educaţiei Naţionale și Cercetării Științifice|http://www.edu.ro/proiecte-acte-normative-0
 Ministerul Finanţelor Publice|http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro
@@ -27,7 +28,6 @@ Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice|http
 Ministerul Tineretului și Sportului|http://mts.ro/proiecte-legislative-in-dezbatere-publica/
 Ministerul Transporturilor|http://mt.gov.ro/web14/transparenta-decizionala/consultare-publica/acte-normative-in-avizare
 Ministerul Turismului|http://turism.gov.ro/transparenta-decizionala-2/
-Ministerul Consultărilor Publice și Dialogului Social|http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/
 Ministerul pentru Relaţia cu Parlamentul|http://mrp.gov.ro/web/category/consultare-publica/?future=false
 Ministerul pentru Românii de Pretutindeni|http://www.dprp.gov.ro/documente-in-consultare-publica/
 Secretariatul General al Guvernului |http://www.sgg.ro/legislativ/
