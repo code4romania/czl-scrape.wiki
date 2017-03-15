@@ -12,8 +12,8 @@ Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/a
 
 # De verificat
 
->[Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
-Ministerul Sănătăţii|http://www.ms.ro/acte-normative-in-transparenta/
+Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
+Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
 Ministerul Comunicaţiilor şi pentru Societatea Informaţională|https://www.comunicatii.gov.ro/?page_id=3517
 Ministerul Afacerilor Externe|http://www.mae.ro/node/2011
 Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
