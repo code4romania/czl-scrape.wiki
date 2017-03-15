@@ -1,0 +1,36 @@
+# Rezultate
+
+Intrare|Minister|Stare|Tehnologie
+-------|--------|-----|----------
+Afaceri|[Ministerul pentru Mediul de Afaceri, Comerț și Antreprenoriat](http://www.antreprenoriat.gov.ro/categorie/transparenta-decizionala/proiecte-in-dezbatere-publica/)|Complet|NodeJS / PHP
+Agricultura|[Ministerul Agriculturii Şi Dezvoltării Rurale](http://www.madr.gov.ro/transparenta-decizionala/proiecte-de-acte-normative.html)|Complet|NodeJS & Nightmare
+Aparare|[Ministerul Apărării Naţionale](http://dlaj.mapn.ro)|Complet|PHP
+Ape si Paduri|[Ministerul Apelor și Pădurilor](http://apepaduri.gov.ro/proiecte-de-acte-normative/)|Date vechi (2014)|
+Camera Deputatilor|[Camera Deputatilor](www.cdep.ro/pls/proiecte/upl_pck.home)|Complet|Python & Scrapy
+Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/articol/1029/despre-ancs-legislatie-proiecte-de-acte-normative)|Complet|NodeJS & Nightmare
+
+
+# De verificat
+
+>[Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
+Ministerul Sănătăţii|http://www.ms.ro/acte-normative-in-transparenta/
+Ministerul Comunicaţiilor şi pentru Societatea Informaţională|https://www.comunicatii.gov.ro/?page_id=3517
+Ministerul Afacerilor Externe|http://www.mae.ro/node/2011
+Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
+Ministerul Culturii|http://www.cultura.ro/proiecte-acte-normative
+Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene|http://www.mdrap.gov.ro/transparenta/consultari-publice
+Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri|http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica
+Ministerul Energiei|http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/
+Ministerul Educaţiei Naţionale și Cercetării Științifice|http://www.edu.ro/proiecte-acte-normative-0
+Ministerul Finanţelor Publice|http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro
+Ministerul Mediului|http://www.mmediu.gov.ro/categorie/proiecte-de-acte-normative/41
+Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice|http://www.mmuncii.ro/j33/index.php/ro/transparenta/proiecte-in-dezbatere
+Ministerul Tineretului și Sportului|http://mts.ro/proiecte-legislative-in-dezbatere-publica/
+Ministerul Transporturilor|http://mt.gov.ro/web14/transparenta-decizionala/consultare-publica/acte-normative-in-avizare
+Ministerul Turismului|http://turism.gov.ro/transparenta-decizionala-2/
+Ministerul Consultărilor Publice și Dialogului Social|http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/
+Ministerul pentru Relaţia cu Parlamentul|http://mrp.gov.ro/web/category/consultare-publica/?future=false
+Ministerul pentru Românii de Pretutindeni|http://www.dprp.gov.ro/documente-in-consultare-publica/
+Secretariatul General al Guvernului |http://www.sgg.ro/legislativ/
+Senatul|https://www.senat.ro/LegiProiect.aspx
+Presedintia|http://www.presidency.ro/ro/presedinte/decrete-si-acte-oficiale
