@@ -8,17 +8,16 @@ Aparare|[Ministerul Apărării Naţionale](http://dlaj.mapn.ro)|Complet|PHP
 Ape si Paduri|[Ministerul Apelor și Pădurilor](http://apepaduri.gov.ro/proiecte-de-acte-normative/)|Date vechi (2014)|
 Camera Deputatilor|[Camera Deputatilor](www.cdep.ro/pls/proiecte/upl_pck.home)|Complet|Python & Scrapy
 Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/articol/1029/despre-ancs-legislatie-proiecte-de-acte-normative)|Complet|NodeJS & Nightmare
-
+Comunicatii|[Ministerul Comunicaţiilor şi pentru Societatea Informaţională](https://www.comunicatii.gov.ro/?page_id=3517)|Complet|Java 8 & Jsoup
+Cultura|[Ministerul Culturii](http://www.cultura.ro/proiecte-acte-normative)|Complet|Java 8 & Webmagic
+Dezvoltare|[Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene](http://www.mdrap.gov.ro/transparenta/consultari-publice)|Complet|Python 2.7 & Scrapy
 
 # De verificat
 
 Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
 Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
-Ministerul Comunicaţiilor şi pentru Societatea Informaţională|https://www.comunicatii.gov.ro/?page_id=3517
 Ministerul Afacerilor Externe|http://www.mae.ro/node/2011
 Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
-Ministerul Culturii|http://www.cultura.ro/proiecte-acte-normative
-Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene|http://www.mdrap.gov.ro/transparenta/consultari-publice
 Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri|http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica
 Ministerul Energiei|http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/
 Ministerul Educaţiei Naţionale și Cercetării Științifice|http://www.edu.ro/proiecte-acte-normative-0
