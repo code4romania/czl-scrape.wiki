@@ -11,17 +11,17 @@ Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/a
 Comunicatii|[Ministerul Comunicaţiilor şi pentru Societatea Informaţională](https://www.comunicatii.gov.ro/?page_id=3517)|Complet|Java 8 & Jsoup
 Cultura|[Ministerul Culturii](http://www.cultura.ro/proiecte-acte-normative)|Complet|Java 8 & Webmagic
 Dezvoltare|[Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene](http://www.mdrap.gov.ro/transparenta/consultari-publice)|Complet|Python 2.7 & Scrapy
-Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|In lucru|C#
+Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|?|C#
 Economie|[Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri](http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica)|Complet|NodeJS & Nightmare
+Educatie|[Ministerul Educaţiei Naţionale și Cercetării Științifice](http://www.edu.ro/proiecte-acte-normative-0)|?|NodeJS & Nightmare
+Energie|[Ministerul Energiei](http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/)|In lucru|Java 8 & Jsoup
 
 # De verificat
 
-Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
+> Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
 Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
 Ministerul Afacerilor Externe|http://www.mae.ro/node/2011
 Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
-Ministerul Energiei|http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/
-Ministerul Educaţiei Naţionale și Cercetării Științifice|http://www.edu.ro/proiecte-acte-normative-0
 Ministerul Finanţelor Publice|http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro
 Ministerul Mediului|http://www.mmediu.gov.ro/categorie/proiecte-de-acte-normative/41
 Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice|http://www.mmuncii.ro/j33/index.php/ro/transparenta/proiecte-in-dezbatere
