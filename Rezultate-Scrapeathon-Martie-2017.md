@@ -1,4 +1,17 @@
-# Rezultate
+Tabelul de mai jos contine o prima evaluare rapida a starii scraperelor. Pentru fiecare scraper:
+
+* am facut setupul conform instructiunilor
+* am executat scraper-ul conform instructiunilor
+* am verificat ca se colecteaza datele
+* am verificat ca datele sunt trimise catre API-ul CZL
+
+Alte note si observatii :
+
+* unde nu exista instructiuni au fost usor de intuit
+* daca am observat ceva evident, am creat un issue
+* nu am intrat in codul propriu-zis mai putin cand a trebuit sa investighez de ce nu porneste un scraper
+* nu am facut o verificare stricta a datelor trimise - asta este subiectul unui efort ulterior
+
 
 Intrare|Minister|Stare|Tehnologie
 -------|--------|-----|----------
@@ -11,7 +24,7 @@ Cercetare|[Ministerul Cercetării și Inovării](http://www.research.gov.ro/ro/a
 Comunicatii|[Ministerul Comunicaţiilor şi pentru Societatea Informaţională](https://www.comunicatii.gov.ro/?page_id=3517)|Complet|Java 8 & Jsoup
 Cultura|[Ministerul Culturii](http://www.cultura.ro/proiecte-acte-normative)|Complet|Java 8 & Webmagic
 Dezvoltare|[Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene](http://www.mdrap.gov.ro/transparenta/consultari-publice)|Complet|Python 2.7 & Scrapy
-Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|?|C#
+Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|Neverificat|C#
 Economie|[Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri](http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica)|Complet|NodeJS & Nightmare
 Educatie|[Ministerul Educaţiei Naţionale și Cercetării Științifice](http://www.edu.ro/proiecte-acte-normative-0)|?|NodeJS & Nightmare
 Energie|[Ministerul Energiei](http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/)|In lucru|Java 8 & Jsoup
