@@ -24,13 +24,9 @@ Munca|[Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstni
 Presedintie|[Presedintia](http://www.presidency.ro/ro/presedinte/decrete-si-acte-oficiale)|Dificil de parsat|
 Pretutindeni|[Ministerul pentru Românii de Pretutindeni](http://www.dprp.gov.ro/documente-in-consultare-publica/)|Dificil de parsat|
 Relatii cu Parlamentul|[Ministerul pentru Relaţia cu Parlamentul](http://mrp.gov.ro/web/category/consultare-publica/?future=false)|In lucru|NodeJS & Nightmare
-
-
-# De verificat
-
-> Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
-Ministerul Tineretului și Sportului|http://mts.ro/proiecte-legislative-in-dezbatere-publica/
-Ministerul Transporturilor|http://mt.gov.ro/web14/transparenta-decizionala/consultare-publica/acte-normative-in-avizare
-Ministerul Turismului|http://turism.gov.ro/transparenta-decizionala-2/
-Secretariatul General al Guvernului |http://www.sgg.ro/legislativ/
-Senatul|https://www.senat.ro/LegiProiect.aspx
+Sanatate|[Ministerul Sănătăţii](http://www.ms.ro/acte-normative-in-transparenta/)|Complet|Python 3.6 & Scrapy
+Senat|[Senatul](https://www.senat.ro/LegiProiect.aspx)|Complet|Java 8 & Webmagic
+SGG|[Secretariatul General al Guvernului](http://www.sgg.ro/legislativ/)|Complet|Python 3.6 & Scrapy
+Tineret|[Ministerul Tineretului și Sportului](http://mts.ro/proiecte-legislative-in-dezbatere-publica/)|Complet|Python 3.6 & Scrapy
+Transport|[Ministerul Transporturilor](http://mt.gov.ro/web14/transparenta-decizionala/consultare-publica/acte-normative-in-avizare)|Complet|NodeJS & Nightmare
+Turism|[Ministerul Turismului](http://turism.gov.ro/transparenta-decizionala-2/)|Dificil de parsat, posibil date vechi|
