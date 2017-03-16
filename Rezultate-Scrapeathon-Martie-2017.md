@@ -15,14 +15,16 @@ Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogso
 Economie|[Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri](http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica)|Complet|NodeJS & Nightmare
 Educatie|[Ministerul Educaţiei Naţionale și Cercetării Științifice](http://www.edu.ro/proiecte-acte-normative-0)|?|NodeJS & Nightmare
 Energie|[Ministerul Energiei](http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/)|In lucru|Java 8 & Jsoup
-Externe|[Ministerul Afacerilor Externe](http://www.mae.ro/node/2011)|Complet|Python3
+Externe|[Ministerul Afacerilor Externe](http://www.mae.ro/node/2011)|Complet|Python 3.6
+Finante|[Ministerul Finanţelor Publice](http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro)|Complet|NodeJS & Nightmare
+Interne|[Ministerul Afacerilor Interne](http://www.mai.gov.ro/index05_1.html)|Complet|NodeJS & Nightmare
+Justitie|[Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)|Complet|Python 3.6 & Scrapy
+
+
 
 # De verificat
 
-> Ministerul Justiţiei|([Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)||
-Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
-Ministerul Afacerilor Interne|http://www.mai.gov.ro/index05_1.html
-Ministerul Finanţelor Publice|http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro
+> Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
 Ministerul Mediului|http://www.mmediu.gov.ro/categorie/proiecte-de-acte-normative/41
 Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice|http://www.mmuncii.ro/j33/index.php/ro/transparenta/proiecte-in-dezbatere
 Ministerul Tineretului și Sportului|http://mts.ro/proiecte-legislative-in-dezbatere-publica/
