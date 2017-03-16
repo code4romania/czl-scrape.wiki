@@ -19,19 +19,18 @@ Externe|[Ministerul Afacerilor Externe](http://www.mae.ro/node/2011)|Complet|Pyt
 Finante|[Ministerul Finanţelor Publice](http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro)|Complet|NodeJS & Nightmare
 Interne|[Ministerul Afacerilor Interne](http://www.mai.gov.ro/index05_1.html)|Complet|NodeJS & Nightmare
 Justitie|[Ministerul Justiţiei](http://www.just.ro/transparenta-decizionala/acte-normative/proiecte-in-dezbatere/)|Complet|Python 3.6 & Scrapy
-
+Mediu|[Ministerul Mediului](http://www.mmediu.gov.ro/categorie/proiecte-de-acte-normative/41)|Complet|Python 2.7 & Scrapy
+Munca|[Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice](http://www.mmuncii.ro/j33/index.php/ro/transparenta/proiecte-in-dezbatere)|Complet|Java 8 & Webmagic
+Presedintie|[Presedintia](http://www.presidency.ro/ro/presedinte/decrete-si-acte-oficiale)|Dificil de parsat|
+Pretutindeni|[Ministerul pentru Românii de Pretutindeni](http://www.dprp.gov.ro/documente-in-consultare-publica/)|Dificil de parsat|
+Relatii cu Parlamentul|[Ministerul pentru Relaţia cu Parlamentul](http://mrp.gov.ro/web/category/consultare-publica/?future=false)|In lucru|NodeJS & Nightmare
 
 
 # De verificat
 
 > Ministerul Sănătăţii|[Ministerul Sănătăţii]http://www.ms.ro/acte-normative-in-transparenta/
-Ministerul Mediului|http://www.mmediu.gov.ro/categorie/proiecte-de-acte-normative/41
-Ministerul Muncii, Familiei, Protecţiei Sociale și Persoanelor Vârstnice|http://www.mmuncii.ro/j33/index.php/ro/transparenta/proiecte-in-dezbatere
 Ministerul Tineretului și Sportului|http://mts.ro/proiecte-legislative-in-dezbatere-publica/
 Ministerul Transporturilor|http://mt.gov.ro/web14/transparenta-decizionala/consultare-publica/acte-normative-in-avizare
 Ministerul Turismului|http://turism.gov.ro/transparenta-decizionala-2/
-Ministerul pentru Relaţia cu Parlamentul|http://mrp.gov.ro/web/category/consultare-publica/?future=false
-Ministerul pentru Românii de Pretutindeni|http://www.dprp.gov.ro/documente-in-consultare-publica/
 Secretariatul General al Guvernului |http://www.sgg.ro/legislativ/
 Senatul|https://www.senat.ro/LegiProiect.aspx
-Presedintia|http://www.presidency.ro/ro/presedinte/decrete-si-acte-oficiale
