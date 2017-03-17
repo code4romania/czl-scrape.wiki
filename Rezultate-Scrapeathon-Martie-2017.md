@@ -26,7 +26,7 @@ Cultura|[Ministerul Culturii](http://www.cultura.ro/proiecte-acte-normative)|Com
 Dezvoltare|[Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene](http://www.mdrap.gov.ro/transparenta/consultari-publice)|Complet|Python 2.7 & Scrapy
 Dialog|[Ministerul Consultărilor Publice și Dialogului Social](http://dialogsocial.gov.ro/categorie/proiecte-de-acte-normative/)|Neverificat|C#
 Economie|[Ministerul Economiei, Comerțului și Relațiilor cu Mediul de Afaceri](http://economie.gov.ro/transparenta-decizionala/proiecte-in-dezbatere-publica)|Complet|NodeJS & Nightmare
-Educatie|[Ministerul Educaţiei Naţionale și Cercetării Științifice](http://www.edu.ro/proiecte-acte-normative-0)|?|NodeJS & Nightmare
+Educatie|[Ministerul Educaţiei Naţionale și Cercetării Științifice](http://www.edu.ro/proiecte-acte-normative-0)|Complet|NodeJS & Nightmare
 Energie|[Ministerul Energiei](http://energie.gov.ro/transparenta-si-integritate/transparenta-decizionala-2/)|Complet|Java 8 & Jsoup
 Externe|[Ministerul Afacerilor Externe](http://www.mae.ro/node/2011)|Complet|Python 3.6
 Finante|[Ministerul Finanţelor Publice](http://www.mfinante.gov.ro/transparent.html?method=transparenta&pagina=acasa&locale=ro)|Complet|NodeJS & Nightmare
