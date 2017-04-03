@@ -24,6 +24,9 @@ Scraperele au nevoie de configurare pentru:
 
 Aceste chei ar trebui să fie introduse prin `settings.py`, sau un fișier `localsettings.py` care să nu fie comis în repository.
 
-### Recomandări pentru spiders
+### Recomandări pentru scris spiders
 * Aruncat excepții cu încredere. Vor fi prinse și logate în sentry.
 * Folosit parsing-ul nativ scrapy, cu xpath/css, în loc de beautifulsoup.
+
+### Rulat scrapere
+Fiecare scraper are un README cu instrucțiuni despre cum se instalează dependențele și cum se rulează. Scraperul pornește ca un proces care preia informația de pe site, o trimite la API, și se oprește. Erorile sunt trimise la sentry; stream-urile stdout și stderr pot conține informații de debugging.
