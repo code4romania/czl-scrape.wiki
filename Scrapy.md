@@ -29,4 +29,4 @@ Aceste chei ar trebui să fie introduse prin `settings.py`, sau un fișier `loca
 * Folosit parsing-ul nativ scrapy, cu xpath/css, în loc de beautifulsoup.
 
 ### Rulat scrapere
-Fiecare scraper are un README cu instrucțiuni despre cum se instalează dependențele și cum se rulează. Scraperul pornește ca un proces care preia informația de pe site, o trimite la API, și se oprește. Erorile sunt trimise la sentry; stream-urile stdout și stderr pot conține informații de debugging.
+Fiecare scraper are un README cu instrucțiuni despre cum se instalează dependențele și cum se rulează. Scraperul pornește ca un proces care preia informația de pe site, o trimite la API, și se oprește. Erorile sunt trimise la sentry; stream-urile stdout și stderr pot conține informații de debugging. Pentru început, scraperele pot fi pornite zilnic, secvențial (pentru a evita încărcarea API-ului sau a serverului pe care rulează), dintr-un script cron.
