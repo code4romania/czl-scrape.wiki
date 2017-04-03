@@ -25,5 +25,5 @@ Scraperele au nevoie de configurare pentru:
 Aceste chei ar trebui să fie introduse prin `settings.py`, sau un fișier `localsettings.py` care să nu fie comis în repository.
 
 ### Recomandări pentru spiders
-* Aruncat excepții cu înceredere. Vor fi prinse și logate în sentry.
+* Aruncat excepții cu încredere. Vor fi prinse și logate în sentry.
 * Folosit parsing-ul nativ scrapy, cu xpath/css, în loc de beautifulsoup.
