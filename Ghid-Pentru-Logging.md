@@ -24,7 +24,7 @@ Un element din prefixul mesajelor este id-ul componentei. Valoarea id-ului este:
 * **czl-scrape-_minister_>** pentru scrapere, unde _minister_ este numele simplu al ministerului pentru care este scris scraperul. De exemplu, id-ul scraperului pentru Ministerul Comunicatiilor va fi **czl-scrape-comunicatii**
 
 ### Formatul de iesire
-Este irelevant unde ajung si cum sunt stocate mesajele. Singurul lucru important este ca toate mesajele de logging sa fie scrise in `stdout`. De acolo mesajele vor fi directionate in functie de mediul de executie, posibil agregate intr-un sistem comun.
+Este irelevant unde ajung si cum sunt stocate mesajele. Singurul lucru important este ca toate mesajele de logging sa fie scrise in `stderr`. De acolo mesajele vor fi directionate in functie de mediul de executie, posibil agregate intr-un sistem comun.
 
 ### Nivelele de logging
 Fiecare mesaj ar trebui logat la nivelul potrivit. Cateva reguli de bun simt:
