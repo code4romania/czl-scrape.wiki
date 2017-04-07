@@ -3,13 +3,13 @@ Logarea ne deschide o fereastra spre comportamentul unui sistem. Scopul acestui 
 ### Formatul unui mesaj
 Mesajele de logging sunt in text simplu, cu un mesaj pe linie. Fiecare mesaj trebuie sa aiba acelasi prefix, compus din cateva elemente descrise in tabelul de mai jos.
 
-|Element|Format|Exemplu
-|-------|------|-------
-|timestamp|ISO-8601 in timezone UTC|2017-04-04T15:57:26,270Z
-|id-ul componentei|vezi sub-sectiunea urmatoare|czl-scrape-comunicatii
-|id-ul firului de executie|alfanumeric|main
-|nivelul de logare|unul din **ERROR**, **WARN**, **INFO** sau **DEBUG**|INFO
-|numele clasei|alfanumeric continand namespace-ul / pachetul din care face parte clasa|ro.code4.czl.scrape.ScraperComunicatii
+|Element|Format|Exemplu|Observatii
+|-------|------|-------|----------
+|timestamp|ISO-8601 in standard UTC|2017-04-04T15:57:26,270Z|
+|id-ul componentei|vezi sub-sectiunea urmatoare|czl-scrape-comunicatii|
+|numele procesului sau al firului de executie|alfanumeric|main|e de preferat numele firului de executie pentru un proces cu multiple fire de executie
+|nivelul de logare|unul din **ERROR**, **WARN**, **INFO** sau **DEBUG**|INFO|
+|numele complet al modulului, clasei sau functiei|alfanumeric|ro.code4.czl.scrape.ScraperComunicatii|e de preferat o informatie cat mai completa, fara a face insa un compromis la nivel de complexitate sau performanta
 
 Un exemplu de mesaj pentru scraperul de la comunicatii:
 ```
